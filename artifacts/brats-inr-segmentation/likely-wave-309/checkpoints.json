@@ -1,0 +1,124 @@
+{
+  "run_metadata": {
+    "created_at": "2025-11-29T10:39:07Z",
+    "config": {
+      "DATA_ROOT": "./data/BraTS-2023",
+      "NUM_FOLDS": 10,
+      "FOLD_INDEX": 0,
+      "GLOBAL_BATCH_SIZE": 16384,
+      "MICRO_BATCH_SIZE": 4096,
+      "FOURIER_FREQS": 64,
+      "HIDDEN_DIMS": [
+        256,
+        256,
+        256,
+        256
+      ],
+      "LR": 0.001,
+      "MIN_LR": 0.0005,
+      "WARMUP_STEPS": 100,
+      "TRAIN_STEPS": 10000,
+      "RNG_SEED": 42,
+      "NUM_CLASSES": 4,
+      "DICE_WEIGHT": 0.5,
+      "CLASS_WEIGHTS": [
+        2.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "FOREGROUND_RATIO": 0.1,
+      "CLIP_NORM": 1.0,
+      "OPTIMIZER_CHOICE": "adamw",
+      "CACHE_SIZE": 128,
+      "SAMPLES_PER_EPOCH": 64,
+      "SAMPLE_CACHE_SIZE": 128,
+      "WANDB_PROJECT": "brats-inr-segmentation",
+      "WANDB_ENTITY": null,
+      "WANDB_RUN_NAME": null,
+      "WANDB_TAGS": [
+        "fourier-features",
+        "INR",
+        "medical-imaging",
+        "segmentation"
+      ],
+      "WANDB_NOTES": "Fourier Feature INR modular training",
+      "accum_steps": 4,
+      "volume_shape": [
+        240,
+        240,
+        155
+      ],
+      "num_modalities": 4,
+      "total_cases": 1251,
+      "train_cases": 1125,
+      "val_cases": 126,
+      "fold_sizes": [
+        126,
+        125,
+        125,
+        125,
+        125,
+        125,
+        125,
+        125,
+        125,
+        125
+      ]
+    }
+  },
+  "latest": [
+    {
+      "step": 10000,
+      "filename": "checkpoint_step010000.npz",
+      "timestamp": "2025-11-30T04:12:31Z",
+      "metrics": {
+        "train_loss": 0.10631567053496838,
+        "train_dice_mean": 0.859266996383667,
+        "train_dice_class_0": 0.993772029876709,
+        "train_dice_class_1": 0.6874651312828064,
+        "train_dice_class_2": 0.8715194463729858,
+        "train_dice_class_3": 0.884311318397522
+      }
+    },
+    {
+      "step": 9800,
+      "filename": "checkpoint_step009800.npz",
+      "timestamp": "2025-11-30T04:06:41Z",
+      "metrics": {
+        "train_loss": 0.10281475633382797,
+        "train_dice_mean": 0.8645387291908264,
+        "train_dice_class_0": 0.9933112859725952,
+        "train_dice_class_1": 0.7037909626960754,
+        "train_dice_class_2": 0.8669693470001221,
+        "train_dice_class_3": 0.8940832018852234
+      }
+    },
+    {
+      "step": 9600,
+      "filename": "checkpoint_step009600.npz",
+      "timestamp": "2025-11-30T04:00:48Z",
+      "metrics": {
+        "train_loss": 0.11101153306663036,
+        "train_dice_mean": 0.8613474369049072,
+        "train_dice_class_0": 0.9930046796798706,
+        "train_dice_class_1": 0.7147733569145203,
+        "train_dice_class_2": 0.8576836585998535,
+        "train_dice_class_3": 0.8799279928207397
+      }
+    }
+  ],
+  "best": {
+    "step": 8993,
+    "filename": "checkpoint_best.npz",
+    "timestamp": "2025-11-30T03:42:29Z",
+    "metrics": {
+      "train_loss": 0.07177646644413471,
+      "train_dice_mean": 0.9047524929046631,
+      "train_dice_class_0": 0.99505615234375,
+      "train_dice_class_1": 0.8162615299224854,
+      "train_dice_class_2": 0.8979678153991699,
+      "train_dice_class_3": 0.9097245931625366
+    }
+  }
+}
